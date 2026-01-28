@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Elluru Harini | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+      <img src="profile.jpg" class="nav-avatar">
+      Elluru Harini
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <button class="btn btn-outline-primary btn-sm" id="themeToggle">🌙</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <h1 class="hero-title">Hi, I'm Elluru Harini</h1>
+        <p class="hero-subtitle">Final Year B.Tech Student | Aspiring Software Developer</p>
+        <p class="hero-text">
+          Strong foundation in Java and Data Structures & Algorithms with hands-on HTML, CSS, JavaScript, and MERN stack experience.
+        </p>
+        <div class="mt-4">
+          <a href="resume.pdf" target="_blank" class="btn btn-light btn-lg me-2">View Resume</a>
+          <a href="https://github.com/harinielluru" target="_blank" class="btn btn-outline-light btn-lg">GitHub</a>
+          <a href="https://linkedin.com/in/e-harini-503893259" target="_blank" class="btn btn-outline-light btn-lg">LinkedIn</a>
+        </div>
+      </div>
+      <div class="col-md-6 text-center mt-4 mt-md-0">
+        <img src="profile1.jpg" class="hero-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section section-light">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I’m a final-year B.Tech student from Pullaiah College of Engineering with a strong foundation in Java and Data Structures & Algorithms.
+    </p>
+    <p>
+      I have hands-on experience with HTML, CSS, and JavaScript and I am currently learning the MERN stack, focusing on backend and full-stack development.
+    </p>
+  </div>
+</section>
+
+<section id="projects" class="section section-muted">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="project-card">
+          <h5>ShopSmart</h5>
+          <span class="badge bg-primary mb-2">MERN Stack</span>
+          <p>JWT authentication, admin inventory management, secure REST APIs.</p>
+          <p>Grocery management app with JWT authentication, role-based access, admin inventory controls, and secure REST API design.</p>
+          <a href="https://github.com/harinielluru/shopsmart" target="_blank">View on GitHub →</a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="project-card">
+          <h5>User Management System</h5>
+          <span class="badge bg-success mb-2">MERN Stack</span>
+          <p>Role-based access control and secure CRUD operations.</p>
+          <p>Backend-driven user management with JWT auth, CRUD operations, and role-based access.</p>
+          <a href="https://github.com/harinielluru" target="_blank">View on GitHub →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section section-light">
+  <div class="container">
+    <h2 class="section-title">Gallery</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97" class="gallery-img"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="gallery-img"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" class="gallery-img"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="gallery-img"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="gallery-img"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="gallery-img"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section-muted">
+  <div class="container text-center">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: <a href="mailto:harinielluru09@gmail.com">harinielluru09@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/e-harini-503893259" target="_blank">linkedin.com/in/e-harini-503893259</a></p>
+    <p>GitHub: <a href="https://github.com/harinielluru" target="_blank">github.com/harinielluru</a></p>
+  </div>
+</section>
+
+<div id="lightbox">
+  <img id="lightbox-img">
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
